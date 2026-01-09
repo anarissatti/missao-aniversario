@@ -1,0 +1,157 @@
+/*
+  Missão Ultrassecreta — Agente Marcelo
+  Tema: Hacker/Agente Secreto
+  Autor: [SEU NOME]
+*/
+
+:root {
+  --bg-main: #101214;
+  --bg-panel: #181a1b;
+  --neon-green: #39ff14;
+  --text-main: #e0ffe0;
+  --text-muted: #7fffd4;
+  --font-terminal: 'Fira Mono', 'Consolas', 'Menlo', 'Monaco', monospace;
+  --border: 1.5px solid #39ff14;
+  --shadow: 0 0 8px #39ff1444;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-terminal);
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main#app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+h1, h2, h3 {
+  color: var(--neon-green);
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+button, .btn {
+  background: none;
+  color: var(--neon-green);
+  border: var(--border);
+  font-family: var(--font-terminal);
+  font-size: 1.1rem;
+  padding: 0.7em 1.5em;
+  border-radius: 5px;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: background 0.2s, color 0.2s;
+}
+button:hover, .btn:hover {
+  background: var(--neon-green);
+  color: var(--bg-main);
+}
+
+input, textarea {
+  background: #181a1b;
+  color: var(--neon-green);
+  border: var(--border);
+  font-family: var(--font-terminal);
+  font-size: 1rem;
+  border-radius: 4px;
+  padding: 0.5em 0.8em;
+  margin-bottom: 1.2rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+label {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 0.3em;
+  display: block;
+}
+
+.terminal {
+  background: #181a1b;
+  color: var(--neon-green);
+  font-family: var(--font-terminal);
+  padding: 1.2em 1em;
+  border-radius: 6px;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  margin-bottom: 1.5em;
+  font-size: 1.08rem;
+  white-space: pre-line;
+}
+
+.typing {
+  border-right: 2px solid var(--neon-green);
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  0%, 100% { border-color: var(--neon-green); }
+  50% { border-color: transparent; }
+}
+
+.fake-analyze {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  margin: 1.2em 0 0.5em 0;
+  letter-spacing: 0.5px;
+}
+
+/* Missão 5 — Carta: visual mais limpo */
+.carta-final {
+  background: #181a1b;
+  border: none;
+  box-shadow: 0 0 24px #39ff1444;
+  color: #e0ffe0;
+  font-size: 1.13rem;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+  font-family: var(--font-terminal);
+}
+
+.carta-final .typing {
+  font-size: 1.13rem;
+  color: #e0ffe0;
+  border-right: 2px solid #39ff14;
+}
+
+@media (max-width: 600px) {
+  .panel, .carta-final {
+    padding: 1.2rem 0.7rem 1.2rem 0.7rem;
+    max-width: 98vw;
+  }
+}
